@@ -1,0 +1,53 @@
+System admim means managing,supporting and mainting computer systems,servers and networks to enusre they run smoothly and seculely
+
+A System Administrator (SysAdmin) is responsible for:
+Installing and configuring operating systems (Linux, Windows)
+Creating and managing user accounts
+Managing servers and storage
+Monitoring system performance
+Applying security updates and patches
+Troubleshooting hardware and software issues
+Performing backups and disaster recovery
+Managing networks and permissions
+
+1. User Management
+
+Create, modify, lock, and delete user accounts.
+
+Create a user
+
+sudo useradd john
+sudo passwd john
+
+Modify a user
+
+sudo usermod -s /bin/bash john
+
+Lock a user account
+
+sudo usermod -L john
+
+Delete a user
+sudo userdel -r john
+
+To see the members of a particular group in Linux, use:
+getent group groupname
+2. Group Management
+
+Groups help manage permissions for multiple users.
+
+Create a group
+
+sudo groupadd developers
+
+Add user to a group
+
+sudo usermod -aG developers john
+
+Check group membership
+
+groups john
+
+chmod 777-its means give the all permissions for owner,others,groups like rwx
+chmod 755-its means give the full permission for owners only and others,groups get only read and write permissions #directaroies & scripts
+chmod 644-its have only read write permissions ther is no excute permiisions owner get rw and groups and other have only read #files
